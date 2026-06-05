@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Mini CRM Web</title>
+
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Mini CRM Web</h1>
+      <p>App simple de contactos desplegable en Railway.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Nuevo contacto</h2>
+
+      <form id="contactForm">
+        <input name="name" placeholder="Nombre *" required />
+        <input name="email" placeholder="Email" type="email" />
+        <input name="phone" placeholder="Teléfono" />
+        <input name="company" placeholder="Empresa" />
+        <textarea name="notes" placeholder="Notas"></textarea>
+
+        <button type="submit">Guardar contacto</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="section-header">
+        <h2>Contactos</h2>
+        <button id="refreshButton" type="button">Actualizar</button>
+      </div>
+
+      <div id="message"></div>
+      <div id="contacts"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
